@@ -7,7 +7,8 @@ Humans process things in an image **intuitively**, we can detect the lanes and e
 
 Altough many objects in the scene can be quite complex to understand for a computer, we can implement a fairly simple algorithm to detect lane markers, infact those markers are relatively easy to process for a computer, they're basically a more or less straight line with a color in high contrast with the road color.
 
-With that approach in mind, we can notice that there's **a lot** of **useless** information in the image.. like 80% of it!  
+With that approach in mind, we can notice that there's **a lot** of **useless** information in the image..  
+like 80% of it!  
 If we want to "teach" a computer how to detect road lanes there's no need to waste computational power to process useless informations.  
 
 So here's an hint:  
