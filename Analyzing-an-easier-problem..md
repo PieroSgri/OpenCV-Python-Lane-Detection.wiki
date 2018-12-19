@@ -1,6 +1,6 @@
 Instead of rushing to processing a video, is worth stating the obvious: a video is just **sequence of frames**, of images.
 
-https://github.com/PieroSgri/OpenCV-Python-Lane-Detection/blob/master/WikiImage/img1.png  
+![](https://github.com/PieroSgri/OpenCV-Python-Lane-Detection/blob/master/WikiImage/img1.png)  
 
 In the above image, the lane markers are obvious to any human observer.  
 Humans process things in an image **intuitively**, we can detect the lanes and every other object in the scene, such as other vehicles, road signs, landscape.  
@@ -11,11 +11,11 @@ With that approach in mind, we can notice that there's **a lot** of **useless** 
 If we want to "teach" a computer how to detect road lanes there's no need to waste computational power to process useless informations.  
 
 So here's an hint:  
-https://github.com/PieroSgri/OpenCV-Python-Lane-Detection/blob/master/WikiImage/img3.png  
+![](https://github.com/PieroSgri/OpenCV-Python-Lane-Detection/blob/master/WikiImage/img3.png)  
 
 **We can cut out all the useless information to process only what we actually need.**  
-So this marks a starting point for our frame processing algorithm.  
-**Note:** I was bored to do mathematical calculations so I tried a bunch of values to find the best ones  
+So this mark a starting point for our frame processing algorithm.  
+**Note:** I was bored to do mathematical calculations so I tried a bunch of values to find the best ones.   
 ```python
     # Define the region of interest, those values are obtained with a trial and error approach
     top_left = [frame.shape[1] / 2 - frame.shape[1] / 20, frame.shape[0] / 2 + frame.shape[0] / 6]
