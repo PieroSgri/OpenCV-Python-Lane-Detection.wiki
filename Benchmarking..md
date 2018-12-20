@@ -8,7 +8,7 @@ While processing a single image is nearly instantaneous, processing an entire vi
 
 **Note 3:** Benchmarking was made using the Driving1.mp4 video found in SourceVideo folder, which is a 25 seconds FullHD 30 Fps video.
 
-**Note 4:** In certain cases the displayed output is resized to fit the screen but the coomputation were made on the original size.
+**Note 4:** In certain cases the displayed output is resized to fit the screen but the computation were made on the original size.
 
 
 ### Benchmark Full Visualization (Overlay + Canny Frame attached) with NO RESIZE:
